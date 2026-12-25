@@ -1,9 +1,10 @@
 {
-  "dependencies": {
-    "@playwright/test": "1.66.1"
-  },
   "scripts": {
     "test": "npx playwright test",
     "codegen": "npx playwright codegen https://pawgetsound.studio"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
   }
 }
