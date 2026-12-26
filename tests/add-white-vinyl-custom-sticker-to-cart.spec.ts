@@ -15,7 +15,7 @@ test('Add white vinyl sticker to cart', async ({ page }) => {
   const fileChooser = await fileChooserPromise;
   await fileChooser.setFiles('resources/test.png');
   // Wait for successful upload, message and image embed
-  await expect(page.getByRole('button', { name: 'Upload artwork' }).filter({ has: page.getByText('Artwork uploaded')})).toHaveCount(1, { timeout: 30000 });
+  await expect(page.getByRole('button', { name: 'Upload artwork' }).filter({ has: page.getByText('Artwork uploaded')})).toHaveCount(1);
   await expect(page.getByRole('button', { name: 'Upload artwork' }).filter({ has: page.locator('img')})).toHaveCount(1);
 
   await page.getByRole('checkbox', { name: 'I own the rights to use and' }).check();
